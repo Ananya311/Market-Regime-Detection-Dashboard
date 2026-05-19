@@ -57,7 +57,8 @@ If `pip` is not recognized, try:
 ```bash
 python -m pip install -r requirements.txt
 ```
-```
+
+---
 
 ---
 
