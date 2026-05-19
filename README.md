@@ -57,25 +57,6 @@ If `pip` is not recognized, try:
 ```bash
 python -m pip install -r requirements.txt
 ```
-
----
-
-## Running the App
-
-```bash
-streamlit run project.py
-```
-
-If `streamlit` is not recognized, try:
-
-```bash
-python -m streamlit run project.py
-```
-
-The app will open in your browser at:
-
-```
-http://localhost:8501
 ```
 
 ---
